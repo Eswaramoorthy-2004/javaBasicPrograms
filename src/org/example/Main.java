@@ -361,6 +361,10 @@ public class Main {
         }
         System.out.println(res);
     }
+    public void printStr(){
+        System.out.println("Hello String");
+    }
+
 
     public static void main(String[] args) {
         Main m = new Main();
